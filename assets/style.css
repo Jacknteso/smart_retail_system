@@ -1,0 +1,6 @@
+body{font-family:Arial,Helvetica,sans-serif;margin:20px}
+header h1{margin:0}
+.product{border:1px solid #ccc;padding:10px;margin:8px;display:inline-block;width:260px;vertical-align:top}
+#cart{position:fixed;right:20px;top:80px;border:1px solid #333;padding:10px;width:260px;background:#f9f9f9}
+.errors{background:#ffd6d6;padding:10px}
+.success{background:#d6ffd6;padding:10px}
